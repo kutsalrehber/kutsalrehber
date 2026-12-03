@@ -1,7 +1,7 @@
 # 🕌 Kutsal Rehber — Ücretsiz & Reklamsız İslam Bilgi Kütüphanesi
 
 [![Web: kutsalrehber.com](https://img.shields.io/badge/Web-kutsalrehber.com-244c40.svg)](https://kutsalrehber.com/)
-[![Açık Veri Sürümü: v2027.2.0](https://img.shields.io/badge/Açık%20Veri%20API-v2027.2.0-92743d.svg)](https://github.com/kutsalrehber/acik-veri/releases/tag/v2027.2.0)
+[![Açık Veri Sürümü: v2027.3.0](https://img.shields.io/badge/Açık%20Veri%20API-v2027.3.0-92743d.svg)](https://github.com/kutsalrehber/acik-veri/releases/tag/v2027.3.0)
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-185a37.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![AI Dizini: llms.txt](https://img.shields.io/badge/LLM%20%2F%20RAG-llms.txt-3b5e4f.svg)](https://kutsalrehber.com/llms.txt)
 
@@ -15,8 +15,8 @@
 - 🖼️ **[İsimli Kandil ve Cuma Tebrik Kartı Aracı](https://kutsalrehber.com/kandil-karti/)** · **[2027 Dini Günler Takvimi](https://kutsalrehber.com/2027-dini-gunler/)**
 - 🕋 **[Umre Modu (Tavaf & Sa'y Sayacı)](https://kutsalrehber.com/tavaf-say-sayaci/)** · **[Hac Modu (Şeytan Taşlama Sayacı)](https://kutsalrehber.com/hac-modu/)** · **[Umre Planlayıcı](https://kutsalrehber.com/umre-planlayici/)**
 
-### 📊 Açık İslami Veri Deposu & Statik JSON API (`9 Veri Seti · 117 Dosya`)
-Geliştiriciler, araştırmacılar, cami/dernek siteleri ve Büyük Dil Modelleri (LLM / RAG) için hazırladığımız **[kutsalrehber/acik-veri](https://github.com/kutsalrehber/acik-veri)** deposu ve **[kutsalrehber.com/acik-veri](https://kutsalrehber.com/acik-veri/)** portalı üzerinden erişebileceğiniz doğrulanmış veri setleri:
+### 📊 Açık İslami Veri Deposu & Statik JSON API (`9 Veri Seti · 118 Dosya`)
+Geliştiriciler, araştırmacılar, cami/dernek siteleri ve Büyük Dil Modelleri (LLM / RAG) için hazırladığımız **[kutsalrehber/acik-veri](https://github.com/kutsalrehber/acik-veri)** deposu, **[Canlı Widget & API Önizleme Sayfası](https://kutsalrehber.github.io/acik-veri/)** ve **[kutsalrehber.com/acik-veri](https://kutsalrehber.com/acik-veri/)** portalı üzerinden erişebileceğiniz doğrulanmış veri setleri:
 
 1. **2026–2027 Diyanet Dini Günler ve Kandiller Takvimi** (`JSON`, `CSV`, `MD`, canlı `webcal://` `ICS`)
 2. **2027 Ramazan İmsakiyesi — Türkiye 81 İl Tam Veri Seti** (`81` il JSON + `2.349` satır tam CSV)
@@ -26,4 +26,4 @@ Geliştiriciler, araştırmacılar, cami/dernek siteleri ve Büyük Dil Modeller
 6. **Esmaül Hüsna (Allah'ın 99 Güzel İsmi: Arapça, Okunuş, Anlam)** (`JSON`, `CSV`)
 7. **Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât Tablosu** (`JSON`, `CSV`, `MD`)
 8. **Hac ve Umre Rükünleri, 6 Mîkat Sınırı ve Cemre Taş Sayıları** (`JSON`, `MD`)
-9. **Kutsal Rehber Tam Kütüphane Kataloğu (`168` Canlı Rehber & Araç)** + **2 Ücretsiz Gömülebilir Cami/Site Widget'ı**
+9. **Kutsal Rehber Tam Kütüphane Kataloğu (`168` Canlı Rehber & Araç)** + **2 Ücretsiz Gömülebilir Cami/Site Widget'ı (81 İl Seçicili v2.0)**
