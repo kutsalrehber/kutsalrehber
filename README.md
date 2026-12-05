@@ -27,3 +27,11 @@ Geliştiriciler, araştırmacılar, cami/dernek siteleri ve Büyük Dil Modeller
 7. **Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât Tablosu** (`JSON`, `CSV`, `MD`)
 8. **Hac ve Umre Rükünleri, 6 Mîkat Sınırı ve Cemre Taş Sayıları** (`JSON`, `MD`)
 9. **Kutsal Rehber Tam Kütüphane Kataloğu (`168` Canlı Rehber & Araç)** + **2 Ücretsiz Gömülebilir Cami/Site Widget'ı (81 İl Seçicili v2.0)**
+
+
+### ✨ Yeni İnteraktif Kamu Yararı Araçları (v2027.4)
+- 📖 **[Namaz Sureleri ve Duaları Dokun-Ezberle Kartları](https://kutsalrehber.com/namaz-sureleri-ezber-kartlari/)** — 17 temel sure ve dua için okunuş gizleme testi ve A4 baskı föyü
+- 🌙 **[30 Günlük Üç Aylar ve Ramazan İbadet & Mukabele Çizelgesi](https://kutsalrehber.com/uc-aylar-ve-ramazan-ibadet-cizelgesi/)** — Tarayıcı hafızalı çetele ve 1080×1350 hikâye ilerleme kartı
+- 🌍 **[Avrupa Fitre, Fidye ve €/CHF/£ Altın Zekâtı Hesaplayıcı](https://kutsalrehber.com/avrupa-zekat-fitre-ve-ibadet-rehberi/)** — 7 Avrupa ülkesi gurbetçi fıkıh ve hesaplama merkezi
+- 🕌 **[Cami, Dernek ve Umre Kafile Paketi](https://kutsalrehber.com/kafile-paketi/)** — Sitene ekle 3 canlı widget kodu + 3 tek sayfa A4 baskı föyü
+- 🏛️ **[CERN Zenodo Kalıcı Akademik Veri Kaydı](https://doi.org/10.5281/zenodo.24850170)** — `DOI: 10.5281/zenodo.24850170`
